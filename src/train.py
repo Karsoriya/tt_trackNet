@@ -1,10 +1,5 @@
-"""
-Training script for TrackNetV2 on a labeled table-tennis ball dataset.
 
-Usage:
-    python -m src.train --data_root /path/to/data --epochs 30 --batch_size 4 \
-        --seq_len 3 --height 288 --width 512 --out weights/tracknet_tt.pth
-"""
+# Training script for TrackNetV2 on a labeled table-tennis ball dataset.
 
 import os
 import sys

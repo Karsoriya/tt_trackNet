@@ -1,24 +1,5 @@
-"""
-Dataset loader for training TrackNetV2 on labeled table-tennis ball videos.
 
-Expected data layout:
-
-    data_root/
-        match_01/
-            frames/
-                0001.jpg
-                0002.jpg
-                ...
-            labels.csv      # columns: frame,x,y,visible  (x,y in pixels; visible 0/1)
-        match_02/
-            ...
-
-`labels.csv` should have one row per frame file (matched by the numeric part
-of the filename). x,y are the ball center in pixels; visible=0 if the ball
-is not visible/occluded in that frame (x,y can be blank).
-
-This mirrors the standard format used to train TrackNetV2-style models.
-"""
+# Dataset loader for training TrackNetV2 on labeled table-tennis ball videos.
 
 import os
 import glob

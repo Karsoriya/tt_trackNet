@@ -1,6 +1,5 @@
-"""
-Exports the full per-frame metrics table (detection, speed, spin) to CSV.
-"""
+
+# Exports the full per-frame metrics table (detection, speed, spin) to CSV.
 
 import pandas as pd
 

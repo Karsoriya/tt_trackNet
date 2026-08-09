@@ -2,7 +2,6 @@
 TrailVisualizer: renders an annotated output video showing:
   - the detected ball position each frame
   - a fading trail of recent positions
-  - live speed (km/h) and spin-type text overlay
 """
 
 from collections import deque

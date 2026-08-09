@@ -2,7 +2,6 @@
 SpinEstimator: approximate ball spin (topspin / backspin / sidespin / none)
 and a rough magnitude estimate.
 
-IMPORTANT — accuracy caveat:
 True spin measurement normally requires either (a) high-speed cameras with
 visible ball markings/logos tracked frame-to-frame, or (b) dedicated
 multi-camera/IR setups. A single broadcast-speed camera and a plain orange
@@ -23,10 +22,6 @@ be filtered:
      noisy at broadcast resolution / frame rate and is used only as a
      secondary, low-weight signal.
 
-Output per-frame: spin_type (none/topspin/backspin/left_sidespin/
-right_sidespin), spin_confidence (0-1), spin_rate_estimate_rps (very rough,
-relative units -- NOT a validated physical rpm value unless calibrated
-against ground truth).
 """
 
 import numpy as np

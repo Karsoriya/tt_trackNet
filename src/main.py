@@ -1,22 +1,3 @@
-"""
-Example (no calibration -> speed reported only in px/s, spin uses pixel-space
-curvature which is less physically meaningful but still directionally useful):
-
-    python -m src.main --video input.mp4 --weights weights/tracknet_tt.pth \
-        --out_csv output/metrics.csv --out_video output/annotated.mp4
-
-Example with full table-corner calibration (recommended for real m/s and
-km/h speeds):
-
-    python -m src.main --video input.mp4 --weights weights/tracknet_tt.pth \
-        --out_csv output/metrics.csv --out_video output/annotated.mp4 \
-        --table_corners "120,300 980,290 1040,650 60,660"
-
---table_corners takes 4 "x,y" pixel points (top-left, top-right,
-bottom-right, bottom-left of the table as seen in the frame), space
-separated.
-"""
-
 import os
 import sys
 import argparse
